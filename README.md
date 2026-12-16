@@ -12,7 +12,7 @@ I build control systems for AI, and resilient, self-healing browser extensions.
 - **[Pocket Sand](https://github.com/magnusribsskog/pocket-sand)**: nine browser tools in one extension. No telemetry, no external libraries.
 - **[Tuner for YouTube](https://github.com/magnusribsskog/tuner-for-youtube)**: self-healing recommendation filter. Stable through YouTube's DOM changes and A/B/n rollouts since May 2026.
 - **[Purple Tuxedo](https://github.com/magnusribsskog/purple-tuxedo)**: experimental heuristics for sparing low effort comments from filtering via deterministic engagement metrics
-- **[Museum of Hostile DOMs](https://magnusribsskog.github.io/museum-of-hostile-doms/)**: an art exhibition that explores how humans and AI handle expectations, while also being a fully functional test suite for extension engineering. ([source](https://github.com/magnusribsskog/museum-of-hostile-doms))
+- **[Museum of Hostile DOMs](https://github.com/magnusribsskog/museum-of-hostile-doms)**: an art exhibition that explores how humans and AI handle expectations, while also being a fully functional test suite for extension engineering. ([visit](https://magnusribsskog.github.io/museum-of-hostile-doms/))
 
 ### Mathematics
 
