@@ -20,5 +20,5 @@ I build control systems for AI, and resilient, self-healing browser extensions.
 
 Florence and Sophie are AI systems running on custom persistence software. That work is under active development, and Tilth is its public face.
 
-**Available for remote work. We take on scoped projects with clear deliverables.**
+**Available for remote work. I take on scoped projects with clear deliverables.**
 [magnus.ribsskog@gmail.com](mailto:magnus.ribsskog@gmail.com)
