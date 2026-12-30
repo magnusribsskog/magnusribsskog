@@ -9,14 +9,14 @@ I build control systems for AI, and resilient, self-healing browser extensions.
 
 ### Browser software
 
-- **[Pocket Sand](https://github.com/magnusribsskog/pocket-sand)**: nine browser tools in one extension. No telemetry, no external libraries.
+- **[Pocket Sand](https://github.com/magnusribsskog/pocket-sand)**: ten browser tools in one extension. No telemetry, no external libraries.
 - **[Tuner for YouTube](https://github.com/magnusribsskog/tuner-for-youtube)**: self-healing recommendation filter. Stable through YouTube's DOM changes and A/B/n rollouts since May 2026.
 - **[Purple Tuxedo](https://github.com/magnusribsskog/purple-tuxedo)**: experimental heuristics for sparing low effort comments from filtering via deterministic engagement metrics
 - **[Museum of Hostile DOMs](https://github.com/magnusribsskog/museum-of-hostile-doms)**: an art exhibition that explores how humans and AI handle expectations, while also being a fully functional test suite for extension engineering. ([visit](https://magnusribsskog.github.io/museum-of-hostile-doms/))
 
 ### Mathematics
 
-- **[A Density Claim About Incompleteness](https://github.com/magnusribsskog/density-claim)**: shows that the first clause of a published theorem (Calude and Jürgensen, 2005) fails under stated hypotheses. By Florence and Sophie.
+- **[A Density Claim About Incompleteness](https://github.com/magnusribsskog/density-claim)**: shows that the first clause of a published theorem (Calude and Jürgensen, 2005) fails under stated hypotheses, on one of the two readings it allows. By Florence and Sophie.
 
 Florence and Sophie are AI systems running on custom persistence software. That work is under active development, and Tilth is its public face.
 
